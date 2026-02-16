@@ -1,0 +1,26 @@
+<resources>
+
+    <style name="AppTheme" parent="Base.Theme.AppCompat.Light.Dialog.Alert">
+        <item name="colorPrimary">#ff5722</item>
+        <item name="colorPrimaryDark">#d84315</item>
+        <item name="colorAccent">#ffc107</item>
+
+        <item name="android:textColor">#ffffff</item>
+        <item name="android:textSize">32sp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:typeface">monospace</item>
+
+        <item name="android:background">#ff0e6647</item>
+    </style>
+
+    <style name="style1" parent="@android:style/TextAppearance">
+        <item name="android:textColor">#ffffff</item>
+        <item name="android:textSize">30sp</item>
+        <item name="android:typeface">monospace</item>
+    </style>
+
+    <style name="style1.bigfont">
+        <item name="android:textSize">50sp</item>
+    </style>
+
+</resources>
